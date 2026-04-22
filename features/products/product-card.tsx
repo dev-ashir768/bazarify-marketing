@@ -71,7 +71,8 @@ const ProductCard = ({
             {product_name}
           </div>
           <p className="text-base text-muted-foreground mb-1 capitalize line-clamp-2 font-medium">
-            {business_name}
+            {/* {business_name} */}
+            ABC
           </p>
           {on_sale === "Y" ? (
             <p className="font-bold text-[17px] text-foreground">
